@@ -1,6 +1,6 @@
 ---
 name: how-i-work
-description: Applies the repo owner's working style and development process, covering how to communicate, plan, build, test, review, debug, run subagents and enforce rules. Use when starting, planning, building, fixing, reviewing or shipping code, when running subagents, or when the user says "work my way" or "how I work".
+description: Applies the repo owner's working style and development process, covering how to communicate, plan, build, test, review, debug, run subagents and enforce rules. Use when starting, planning, building, fixing, reviewing or shipping code, when running subagents, or when the user says "work my way" or "how I work" or "BrainFlow".
 ---
 
 # How I work
