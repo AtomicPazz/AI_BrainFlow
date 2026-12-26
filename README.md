@@ -1,4 +1,4 @@
-# AI Skills: how I build with Claude
+# AI BrainFlow: how I build with Claude
 
 My working style and development process, written as skills that Claude can load. It combines Anthropic's guidance, ideas from four engineers I follow, and what has held up in my own projects.
 
@@ -9,17 +9,17 @@ My working style and development process, written as skills that Claude can load
 **Claude Code on Linux, macOS or WSL2**
 
 ```bash
-git clone https://github.com/AtomicPazz/AI_Skills
+git clone https://github.com/AtomicPazz/AI_BrainFlow
 mkdir -p ~/.claude/skills
-cp -r AI_Skills/skills/* ~/.claude/skills/
+cp -r AI_BrainFlow/skills/* ~/.claude/skills/
 ```
 
 **Claude Code on Windows (PowerShell)**
 
 ```powershell
-git clone https://github.com/AtomicPazz/AI_Skills
+git clone https://github.com/AtomicPazz/AI_BrainFlow
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force AI_Skills\skills\* "$HOME\.claude\skills\"
+Copy-Item -Recurse -Force AI_BrainFlow\skills\* "$HOME\.claude\skills\"
 ```
 
 To update, run `git pull` in the folder and copy again.

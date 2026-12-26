@@ -1,4 +1,4 @@
-# AI skills
+# AI BrainFlow
 
 This repo is public. Keep employer details, client names, private project details and personal information out of it.
 
